@@ -49,3 +49,11 @@ In this lab, you will use the supplied UE/gNB logs and a Wireshark MAC-NR trace 
     - delivery: [**file link for lab 5 assignment here**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab5_Assignment/lab5_tasks.md)
     - PCAP: [**Lab5.pcap**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab5_Assignment/Lab-Resource/Lab5.pcap)
     - Logs: [**Lab5-ue.log**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab5_Assignment/Lab-Resource/Lab5-ue.log) · [**Lab5-gnb.log**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab5_Assignment/Lab-Resource/Lab5-gnb.log)
+
+
+- **LAB6 : NTN Initial Access and RRC Connection Setup**
+    - Goal:
+In this lab, you will run OAI over an RFsimulator LEO satellite channel and trace how a UE syncs under long delay and Doppler, reads MIB/SIB1/SIB19, completes Random Access and reaches RRC_CONNECTED, then compare the NTN procedure with the terrestrial one from Lab 5.
+    - delivery: [**file link for lab 6 assignment here**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab6_Assignment/lab6_tasks.md)
+    - PCAP: [**Lab6-NTN-macnr.pcap**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab6_Assignment/Lab-Resource/Lab6-NTN-macnr.pcap)
+    - Logs: [**Lab6-NTN-ue.log**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab6_Assignment/Lab-Resource/Lab6-NTN-ue.log) · [**Lab6-NTN-gnb.log**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab6_Assignment/Lab-Resource/Lab6-NTN-gnb.log)
