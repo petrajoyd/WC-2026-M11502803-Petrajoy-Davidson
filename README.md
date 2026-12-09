@@ -57,3 +57,10 @@ In this lab, you will run OAI over an RFsimulator LEO satellite channel and trac
     - delivery: [**file link for lab 6 assignment here**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab6_Assignment/lab6_tasks.md)
     - PCAP: [**Lab6-NTN-macnr.pcap**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab6_Assignment/Lab-Resource/Lab6-NTN-macnr.pcap)
     - Logs: [**Lab6-NTN-ue.log**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab6_Assignment/Lab-Resource/Lab6-NTN-ue.log) · [**Lab6-NTN-gnb.log**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab6_Assignment/Lab-Resource/Lab6-NTN-gnb.log)
+
+
+- **LAB7 : O-RAN Near-RT RIC and xApp**
+    - Goal:
+In this lab, you will connect the OAI gNB to a FlexRIC Near-RT RIC over E2, discover it from an xApp over E42, subscribe to KPM measurements, compare the reports under Idle, DL and UL traffic, and show from your own logs that no RAN control took place.
+    - delivery: [**file link for lab 7 assignment here**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab7_Assignment/lab7_tasks.md)
+    - Tasks: [**Task 1 – E2 Setup**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab7_Assignment/lab7_tasks.md#6-task-1-e2-setup-and-gnb-identity--25-points) · [**Task 2 – E42 Setup**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab7_Assignment/lab7_tasks.md#7-task-2-e42-setup-and-e2-node-discovery--15-points) · [**Task 3 – KPM Subscription**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab7_Assignment/lab7_tasks.md#9-task-3-kpm-subscription-and-indication--20-points) · [**Task 4 – Idle/DL/UL**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab7_Assignment/lab7_tasks.md#10-task-4-idle-dl-and-ul-comparison--25-points) · [**Task 5 – MSC**](https://github.com/petrajoyd/WC-2026-M11502803-Petrajoy-Davidson/blob/main/Lab7_Assignment/lab7_tasks.md#11-task-5-assemble-the-procedure-and-find-its-boundary--15-points)
